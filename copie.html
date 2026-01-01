@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="forme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>site de chaussures</title>
+</head>
+
+<body class="b1">
+    <section class="page" style="margin-right: -10%;">
+        <div class="resp">
+            <img src="IMAGE_SITE_CHAUSSURE.jpeg" class="im" alt="">
+            <span class="but" onclick="clique()"><i class="fa-solid fa-bars"></i></span>
+        </div>
+        <div class="entete">
+            <ul>
+                <li><a href="#ACC">ACCEUIL</a></li>
+            </ul>
+            <ul>
+                <li><a href="#COM">COMMENTAIRE</a></li>
+            </ul>
+            <ul>
+                <li><a href="#prod" style="display: flex;">COMMANDE&nbsp; <i class="fa-solid fa-cart-shopping"
+                            style="font-size: 90%;"></i></strong></a></li>
+            </ul>
+            <ul>
+                <li><a href="#CON">CONTACT</a></li>
+            </ul>
+        </div>
+    </section>
+    <div class="corps">
+        <div class="res">
+            <input type="text" class="research" placeholder="🔍 Search">
+            <button
+                style="text-align: center;  border-radius: 0px 5px 5px 0px; border: none; background-color: #0d6efd; width: 10%;margin-top: 3.8%;">🔍</button>
+        </div>
+        <div id="alerte">Chaussure ajoutee</div>
+        <!-- photo chaussures -->
+        <main id="ACC">
+            <div class="tetechau"> shop shoes👟👟
+                 <span
+                    style="float: right; color: orange; align-items: center; padding-top: 2%;"><i
+                        class="fa-solid fa-cart-shopping"></i>
+                </span>
+            </div><span id="panier-count">0</span>
+            <Article >
+                <section class="images">
+                    <div class="container">
+                        <img src="pht3.jpg" alt="" class="pre_image" style=" width: 100%; height: 70% ;">
+                        <p class="prix ">Babouche tout noir&nbsp;&nbsp;&nbsp; 5000 FCFA</p>
+                        <button onclick="ajouter('Babouche tout noir',5000)" style="margin-bottom: -25%;">add to card
+                            &nbsp;<i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div class="container">
+                        <img src="pht1.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> babouche moitie noir&nbsp;&nbsp;&nbsp;5000 FCFA</p>
+                        <button onclick="ajouter('babouche  moitie noir',5000)">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht5.jpg" alt="" class="pre_image" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Givenchy tout noir&nbsp;&nbsp;&nbsp; 15000 FCFA</p>
+                        <button onclick="ajouter('Givenchy tout noir',15000)">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div class="container">
+                        <img src="pht6.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Chaussure marque LACOSTE&nbsp;&nbsp;&nbsp;<span id="prix">10000</span> FCFA</p>
+                        <button onclick="ajouter('Chaussure marque LACOSTE')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht8.jpg" alt="" class="pre_image" style=" width: 100%; height: 70% ">
+                        <p class="prix">Paire marrone&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Paire marrone')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                    <div class="container">
+                        <img src="pht7.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Pair noir&nbsp;&nbsp;&nbsp; <span id="prix">15000 </span> FCFA</p>
+                        <button onclick="ajouter('Pair noir ')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht12.jpg" alt="" style=" width: 100%; height:70%">
+                        <p class="prix"> Air force bleu fonce&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Air force bleu fonce')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                    <div class="container">
+                        <img src="pht13.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Air force blanche&nbsp;&nbsp;&nbsp; <span id="prix">15000 </span> FCFA</p>
+                        <button onclick="ajouter('Air force blanche')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht19.jpg" alt="" class="pre_image" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Chaussure noir blanc&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Chaussure noir blanc')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                    <div class="container">
+                        <img src="pht15.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> La samba&nbsp;&nbsp;&nbsp; <span id="prix">15000 </span> FCFA</p>
+                        <button onclick="ajouter(' La samba')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht18.jpg" alt="" class="pre_image" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Naked wolfe black&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Naked wolfe black')" onclick="ajouter('babouche noir')">add to card
+                            &nbsp;<i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div class="container">
+                        <img src="pht17.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix">Naked wolfe orange&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Naked wolfe orange')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht9.jpg" alt="" style="width: 100%; height:70%">
+                        <p class="prix"> Paire noir&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Paire noir')" style="margin-top: -5% ;">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div class="container">
+                        <img src="pht14.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Air jordan&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Air jordan')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht16.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Air force bleu clair&nbsp;&nbsp;&nbsp; <span id="prix">15000</span> FCFA</p>
+                        <button onclick="ajouter('Air force bleu clair')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                    <div class="container">
+                        <img src="pht10.jpg" alt="" class="pre_image" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Blue ogiy &nbsp;&nbsp;&nbsp; <span id="prix">15000 </span> FCFA</p>
+                        <button onclick="ajouter(' Blue ogiy ')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button><br>
+                    </div>
+                </section>
+                <section class="images">
+                    <div class="container">
+                        <img src="pht2.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Babouche semi noir&nbsp;&nbsp;&nbsp; 5000 FCFA</p>
+                        <button onclick="ajouter('Babouche semi noir',5000)">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div class="container">
+                        <img src="pht11.jpg" alt="" style=" width: 100%; height: 70% ">
+                        <p class="prix"> Nike blanc noir&nbsp;&nbsp;&nbsp; 1<span id="prix">5000</span> FCFA</p>
+                        <button onclick="ajouter('Nike blanc noir')">add to card &nbsp;<i
+                                class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                </section>
+            </Article>
+        </main>
+        <section id="prod">
+            <div class="bloc-panier-et-paiement">
+                <div class="panier">
+                    <h2>Panier</h2>
+                    <table id="table-panier">
+                        <thead>
+                            <tr>
+                                <th>Nom</th>
+                                <th>prix (FCFA)</th>
+                                <th>Taille</th>
+                                <th>Quantite</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody id="contenu-panier"></tbody>
+                </div>
+                <div class="paiement-section">
+                    <h7>Mode de paiement</h7>
+                    <select name="" id="modePaiement" onchange="afficherChampsPaiement()">
+                        <option value="">--selectionner un mode--</option>
+                        <option value="momo">Mobile Money </option>
+                        <option value="cb">carte bancaire </option>
+                        <option value="Paypal">Paypal </option>
+                    </select>
+                    <div id="champsPaiement"></div>
+                    <button onclick="validerCommande()" id="val" style="margin: 5%;">valider la commande</button>
+                </div>
+                </table>
+            </div>
+        </section>
+        <!--les commentaires -->
+        <h3 style="text-align: center;" id="COM"> commentaires</h3>
+        <nav class="avis ">
+            <div class="commentaires">
+                <p><strong>BRICE:</strong> </p>
+                <p style="padding-left:60px;"> J'ai apprecier la qualité rapide de la livraison ainsi que la chaussure
+                    <br>
+                    merci M.BRYCES
+                </p>
+            </div>
+            <div class="commentaires">
+                <p><strong>TALA:</strong> </p>
+                <p style="padding-left:60px ;"> Tes chaussures sont juste waouh<br>
+                    merci infirniment M.BRYCES</p>
+            </div>
+            <div class="commentaires">
+                <p><strong>arthur:</strong> </p>
+                <p style="padding-left:60px ;">Bon rapport qualite-prix. C'est deja ma troisième commande ,
+                    je suis
+                    toujours
+                    satisfait <br> merci M.BRYCES </p>
+            </div>
+            <div class="commentaires">
+                <p><strong>SIMON:</strong> </p>
+                <p style="padding-left:60px ;">Chaussures tres stylées et super légère ,
+                    je vais repasse une autre
+                    commnande demain </p>
+            </div>
+            <div class="commentaires">
+                <p><strong>ORNEL:</strong> </p>
+                <p style="padding-left:60px ;"> J'ai acheté deux paires pour offrir et
+                    elles ont fait des sensations
+                    <br> merci
+                    infirniment M.BRYCES
+                </p>
+            </div>
+            <div class="commentaires">
+                <p><strong>kuroku:</strong> </p>
+                <p style="padding-left:60px ; "> Les chaussures sont vraiment confortable et la qualite est top <br>
+                    merci
+                    infirniment M.BRYCES
+                </p>
+            </div>
+        </nav>
+        <div id="ajout"> </div>
+        <fieldset style="box-shadow:  6px 6px 6px 6px rgba(0, 0,0,0.5);">
+            <legend>Laissez moi un commentaire</legend>
+            <label for="">Nom: </label>
+            <input type="text" id="prnom" style="width: 15vh; height: 5vh; border-radius: 9px ;border: solid;font-size: 4vh;"><br>
+            <label for="">Commentaire:</label>
+            <input type="text" class="tecom" id="com" style=" width:59vh ; height: 9vh;border-radius: 9px; border: solid; font-size: 3vh;">
+            <button id="butcom"  onclick="clik()">+</button>
+        </fieldset>
+        </main>
+        <!--formulaire de commande -->
+        <div id="CON" class="pcontact">
+            <h3 id="pass">contacter moi : </h3>
+            <p class="contact">Addresse e-mail :<a href="mailto:stephanepente7@gmail.com"> stephanepente7@gmail.com</a> <br><br>
+                Tel:&nbsp;&nbsp; +237 694390289 <button style="width: 33vh;margin: 0% 0% 0% 30%;"> <a
+                        href="whatsapp://send?phone=237694390289&text=oui bonjour M.BRYCES ,c'est par rapport a votre site de chaussures ,je voulais savoir quelque chose "><i
+                            class="fa-brands fa-whatsapp" style="color: #63E6BE;"></i></a></button><br><br>
+                Linkedin : STEPHANE PENTE <br><br>7J/7J</p>
+        </div>
+        <P style="font-size: 50px;">suivez-nous sur nos differents plateforme !</P>
+        <!-- les logos web -->
+        <Section class="logo">
+            <div class="main">
+                <div class="button">
+                    <div class="s-icon">
+                        <i class="fa-brands fa-facebook"> </i>
+                    </div>
+                    <span>facebook</span>
+                </div>
+                <div class="button">
+                    <div class="s-icon">
+                        <i class="fa-brands fa-linkedin"> </i>
+                    </div>
+                    <span>linkedin </span>
+                </div>
+                <div class="button">
+                    <div class="s-icon">
+                        <i class="fa-brands fa-instagram"> </i>
+                    </div>
+                    <span>instagram</span>
+                </div>
+                <div class="button">
+                    <div class="s-icon">
+                        <i class="fa-brands fa-github"> </i>
+                    </div>
+                    <span>github</span>
+                </div>
+            </div>
+        </Section>
+        <footer> bryces@2025 tous droits reserves </footer>
+    </div>
+    <script>
+        let currentIndex = 0;
+        const sections = document.querySelectorAll('section.images');
+        function showNextSection() {
+
+            const currentSection = sections[currentIndex];
+            const currentContainers = currentSection.querySelectorAll('.container');
+            currentContainers[0].style.display = 'none';
+
+            currentIndex = (currentIndex + 1) % sections.length;
+
+            const nextSection = sections[currentIndex];
+            const nextContainers = nextSection.querySelectorAll('.container');
+            nextContainers[0].style.display = 'flex';
+        }
+
+        setInterval(showNextSection, 3000);
+
+
+        let panier = [];
+        let compteurPanier = 0;
+
+        function ajouter(nomChaussure, prix) {
+            compteurPanier++;
+            document.getElementById('panier-count').innerText = compteurPanier;
+            const alerte = document.getElementById('alerte');
+            alerte.innerText = nomChaussure + ' ajoutée au panier ✔';
+            alerte.style.left = '20px';
+            setTimeout(() => {
+                alerte.style.left = '-300px';
+            }, 2000);
+
+            const taille = 42;
+            const index = panier.findIndex(p => p.nom === nomChaussure && p.taille === taille);
+
+            if (index !== -1) {
+                panier[index].quantite++;
+            } else {
+                panier.push({ nom: nomChaussure, prix: prix, taille: taille, quantite: 1 });
+            }
+            afficherPanier();
+        }
+
+        function afficherPanier() {
+            const tbody = document.getElementById('contenu-panier');
+            tbody.innerHTML = "";
+
+            panier.forEach((produit, i) => {
+                const ligne = document.createElement('tr');
+                ligne.innerHTML = `
+            <td>${produit.nom}</td>
+            <td>${produit.prix}</td>
+            <td>${produit.taille}</td>
+            <td>
+                <button onclick="changerQuantite(${i}, -1)">-</button>
+                ${produit.quantite}
+                <button onclick="changerQuantite(${i}, 1)">+</button>
+            </td>
+            <td>${produit.prix * produit.quantite}</td>`;
+
+                tbody.appendChild(ligne);
+            });
+        }
+
+        function changerQuantite(index, changement) {
+            panier[index].quantite += changement;
+
+            if (panier[index].quantite <= 0) {
+                panier.splice(index, 1);
+                compteurPanier--;
+            } else {
+                compteurPanier += changement;
+            }
+
+            document.getElementById('panier-count').innerText = compteurPanier;
+            afficherPanier();
+        }
+        function afficherChampsPaiement() {
+            const type = document.getElementById("modePaiement").value;
+            const champs = document.getElementById("champsPaiement");
+            if (type == "momo") {
+                champs.innerHTML = `
+                <label>Numero Mobile Money:<label>
+                    <input style="margin-top:3%" type="tel" placeholder="EX:6XXXXXXXX">`;
+            } else if (type == "cb") {
+                champs.innerHTML = `
+                <label>Numero de carte:<label>
+                    <input style="margin-top:3%" type="text" placeholder="EX:6XXXXXXXX">`;
+            } else if (type == "Paypal") {
+                champs.innerHTML = `
+                <label>Email paypal:<label>
+                    <input style="margin-top:3%" type="email" placeholder="exemple@email.com">`;
+            } else {
+                champs.innerHTML = "";
+            }
+        }
+        function validerCommande() {
+            alert("Commande validee")
+        }
+
+        var button = document.getElementById('butcom');
+        var input1 = document.getElementById('prnom');
+        var input2 = document.getElementById('com');
+        var espace = document.getElementById('ajout');
+        window.onload = loadComments;
+        function clik() {
+            if (input1.value.trim() != "" && input2.value != "") {
+                var commentaireDiv = document.createElement('div');
+                commentaireDiv.className = 'commentaire';
+                var paragraphe = document.createElement('p');
+                paragraphe.innerHTML = "<div style='text-transform: uppercase;font-weight: bolder; font-size: 30px;margin-left:20px; margin-bottom:-50px;'>" + input1.value +
+                    ":</div> " + "</br></br>" + "<div style='padding-left:60px;padding-right:20px;font-size: 30px;'>" + input2.value + "</div> ";
+                saveComment(input1.value, input2.value);
+                input1.value = "";
+                input2.value = "";
+                commentaireDiv.appendChild(paragraphe);
+                espace.appendChild(commentaireDiv);
+            } else {
+                alert("Veuillez remplir les deux champs");
+            }
+        }
+        function saveComment(prenom, commentaire) {
+            // Récupérer les commentaires existants
+            var comments = JSON.parse(localStorage.getItem('comments')) || [];
+            comments.push({ prenom: prenom, commentaire: commentaire }); // Ajouter le nouveau commentaire
+            localStorage.setItem('comments', JSON.stringify(comments)); // Sauvegarder les commentaires
+        }
+
+        function loadComments() {
+            var comments = JSON.parse(localStorage.getItem('comments')) || [];
+            comments.forEach(function (comment) {
+                displayCommentaire(comment);
+            });
+        }
+
+        function displayCommentaire(comment) {
+            var commentaireDiv = document.createElement('div');
+            commentaireDiv.className = 'commentaire';
+            var paragraphe = document.createElement('p');
+            paragraphe.innerHTML = "<div style='text-transform: uppercase;font-weight: bolder; font-size: 30px;margin-left:20px; margin-bottom:-50px;'>"
+                + comment.prenom + ":</div> " +
+                "</br></br>" + "<div style='padding-left:60px;padding-right:20px;font-size: 30px;'>"
+                + comment.commentaire + "</div>";
+            commentaireDiv.appendChild(paragraphe);
+            espace.appendChild(commentaireDiv);
+        }
+
+        function afficherProduit() {
+            document.getElementById
+        }
+        const navi = document.querySelector(".entete");
+        function clique() {
+            navi.classList.toggle('trans')
+        }
+    </script>
+
+</body>
+
+</html>

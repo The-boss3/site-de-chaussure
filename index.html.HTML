@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>connexion</title>
+    <link rel="stylesheet" href="forme.css">
+</head>
+<body style="background-color: #f4f4f4;">
+    
+    <div class="creer" style="margin-top: 9%;margin-bottom: 7%; ">
+        <img src="IMAGE_SITE_CHAUSSURE.jpeg"  style="border-radius: 15%;width: 15vh;margin-top:2% ; align-items: center;" alt="">
+    <div class="deb" style="text-align: center;">
+    <h1 > Connexion</h1> 
+</div>
+<form action="">
+<label for="mail" style=" font-weight: bolder ;"> E-mail:</label> <br>
+    <input type="email" placeholder="bryces@gmail.com "required style="padding-left: 3%; width: 64vh; height: 6vh; background-color: gainsboro; border:none;border-radius:7px" id="mail"><br><br>
+<label for="passw" style=" font-weight: bolder ;"> Mot de passe:</label> <br>
+    <input type="password" placeholder="............. " required style=" font-size: 25px;padding-left: 3%; width: 64vh ; height: 6vh; background-color: gainsboro; border:none;border-radius:7px" id="passw"><br><br>
+<w"><br><br>
+
+<button style="width: 65vh; cursor: pointer; height: 35px; color: white; border: none ; border-radius: 7px; background-color: black;">Se connecter</button>
+<P>Vous avez deja compte &nbsp; <span style="font-weight: bolder;"><a href="inscription.html" >S'inscrire</a> </span></P>
+</form>
+</div>
+<script>
+  function validateForm() {
+    const email = document.getElementById('mail').value;
+    const password = document.getElementById('passw').value;
+
+    if (email && password) {
+      window.location.href = 'copie.html'; // Redirection vers le lien
+      return false; // Empêche l'envoi du formulaire pour ne pas recharger la page
+    } else {
+      alert('Veuillez remplir tous les champs.');
+      return false; // Empêche l'envoi du formulaire
+    }
+  }
+</script>
+</body>
+</html>
